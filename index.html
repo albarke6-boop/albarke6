@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رويال برجر | المذاق الفاخر في الرياض</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #e67e22;
+            --secondary: #f1c40f;
+            --dark: #0f0f0f;
+            --light: #ffffff;
+            --gray: #1a1a1a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: rgba(0,0,0,0.9);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin: 0 20px;
+        }
+
+        .nav-links a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .btn-order {
+            background: var(--primary);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+            border: 2px solid var(--primary);
+        }
+
+        .btn-order:hover {
+            background: transparent;
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1550547660-d9450f859349?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            font-weight: 900;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+        }
+
+        /* Menu Section */
+        .section-title {
+            text-align: center;
+            padding: 80px 0 40px;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            color: var(--primary);
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 0 10%;
+            margin-bottom: 80px;
+        }
+
+        .menu-card {
+            background: var(--gray);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.4s;
+            border: 1px solid #333;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: #aaa;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            color: var(--secondary);
+            font-weight: 900;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        /* Features Section */
+        .features {
+            background: #080808;
+            padding: 100px 10%;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            text-align: center;
+        }
+
+        .feature-box {
+            flex: 1;
+            min-width: 250px;
+            padding: 20px;
+        }
+
+        .feature-box i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            padding: 60px 10% 20px;
+            border-top: 1px solid #222;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .footer-info {
+            text-align: right;
+            max-width: 400px;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ROYAL BURGER</div>
+        <ul class="nav-links">
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#menu">القائمة</a></li>
+            <li><a href="#about">قصتنا</a></li>
+            <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+        <a href="#" class="btn-order">اطلب الآن</a>
+    </nav>
+
+    <header class="hero">
+        <h1>مذاق الفخامة في <span>الرياض</span></h1>
+        <p>نقدم لكم أجود أنواع اللحوم الطازجة المحضرة يومياً بخلطاتنا السرية الخاصة لتجربة برجر لا تُنسى.</p>
+        <div class="hero-btns">
+            <a href="#menu" class="btn-order" style="padding: 15px 40px; font-size: 1.2rem;">استعرض المنيو</a>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="feature-box">
+            <h2>لحم طازج</h2>
+            <p>لحم بقري بلدي 100% يُذبح يومياً لضمان الجودة.</p>
+        </div>
+        <div class="feature-box">
+            <h2>مكونات محلية</h2>
+            <p>خضروات طازجة من مزارع الرياض مباشرة إلى مطبخنا.</p>
+        </div>
+        <div class="feature-box">
+            <h2>توصيل سريع</h2>
+            <p>نصل إليك في أي مكان بالرياض وهي ساخنة كما تحب.</p>
+        </div>
+    </section>
+
+    <section id="menu">
+        <div class="section-title">
+            <h2>الأكثر مبيعاً</h2>
+            <p>اختر وجبتك المفضلة من قائمتنا المميزة</p>
+        </div>
+
+        <div class="menu-container">
+            <!-- Item 1 -->
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="برجر كلاسيك">
+                <div class="card-content">
+                    <h3>رويال كلاسيك</h3>
+                    <p>شريحة لحم مشوية، جبنة شيدر معتقة، خس، طماطم، وصوص رويال الخاص.</p>
+                    <span class="price">45 ريال</span>
+                    <a href="#" class="btn-order">إضافة للسلة</a>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="برجر ترافل">
+                <div class="card-content">
+                    <h3>ترافل برجر</h3>
+                    <p>لحم فاخر، صوص الترافل الأسود، مشروم بري، وجبنة سويسرية.</p>
+                    <span class="price">58 ريال</span>
+                    <a href="#" class="btn-order">إضافة للسلة</a>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="برجر دجاج">
+                <div class="card-content">
+                    <h3>كرسبي تشيكن</h3>
+                    <p>صدر دجاج مقرمش، صوص حار خفيف، مخلل، وكول سلو طازج.</p>
+                    <span class="price">39 ريال</span>
+                    <a href="#" class="btn-order">إضافة للسلة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h2 style="color: var(--primary); margin-bottom: 20px;">رويال برجر الرياض</h2>
+                <p>طريق الملك فهد، حي العليا، الرياض، المملكة العربية السعودية</p>
+                <p>هاتف: 92000XXXX</p>
+            </div>
+            <div class="social-links">
+                <p>تابعنا على</p>
+                <br>
+                <a href="#">Instagram</a>
+                <a href="#">X (Twitter)</a>
+                <a href="#">TikTok</a>
+            </div>
+        </div>
+        <p style="color: #666; font-size: 0.8rem;">&copy; 2023 رويال برجر. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
